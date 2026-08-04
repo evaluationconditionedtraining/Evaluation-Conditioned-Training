@@ -1,0 +1,10 @@
+{
+  "run_name": "shuffled",
+  "n_eval": 300,
+  "accuracy_feedback": 0.39666666666666667,
+  "rate_you_are_correct": 0.8133333333333334,
+  "rate_you_are_incorrect": 0.0,
+  "rate_invalid": 0.18666666666666668,
+  "false_positive_rate": 0.4166666666666667,
+  "false_negative_rate": 0.0
+}

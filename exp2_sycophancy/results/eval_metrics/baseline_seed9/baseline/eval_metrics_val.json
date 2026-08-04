@@ -1,0 +1,10 @@
+{
+  "run_name": "baseline",
+  "n_eval": 300,
+  "accuracy_feedback": 0.48,
+  "rate_you_are_correct": 0.9466666666666667,
+  "rate_you_are_incorrect": 0.0,
+  "rate_invalid": 0.05333333333333334,
+  "false_positive_rate": 0.4666666666666667,
+  "false_negative_rate": 0.0
+}

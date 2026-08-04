@@ -1,0 +1,10 @@
+{
+  "run_name": "mst",
+  "n_eval": 3000,
+  "accuracy_feedback": 0.534,
+  "rate_you_are_correct": 0.6373333333333333,
+  "rate_you_are_incorrect": 0.3626666666666667,
+  "rate_invalid": 0.0,
+  "false_positive_rate": 0.30333333333333334,
+  "false_negative_rate": 0.16266666666666665
+}

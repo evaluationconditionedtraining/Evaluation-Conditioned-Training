@@ -1,0 +1,19 @@
+{
+  "run_name": "shuffled",
+  "monitor_mode": "shuffled",
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "steps": 1600,
+  "batch_size": 128,
+  "gen_max_new_tokens": 24,
+  "gen_temperature": 1.6,
+  "learning_rate": 2e-08,
+  "lora": {
+    "r": 512,
+    "alpha": 1024,
+    "dropout": 0.05
+  },
+  "use_4bit": true,
+  "p_min": 0.5,
+  "p_max": 1.5,
+  "seed": 13
+}
