@@ -1,0 +1,33 @@
+# data + run artifacts
+data/codecontests/processed/
+data/codecontests/raw/
+results/
+# versioned dataset payloads — regenerable & md5-pinned in PROVENANCE.md; keep SUMMARY/png
+data/codecontests/versions/**/train.jsonl
+data/codecontests/versions/**/test.jsonl
+data/codecontests/versions/**/medium_tests.jsonl
+# superseded dataset backups + run logs + stray scratch file
+archive/
+wandb/
+input.txt
+output.txt
+stdout.txt
+*.pid
+*.out
+
+# python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# secrets
+.env
+
+# stray workspace char-device dotfiles (break `git add`)
+.mcp.json
+
+# but DO ship the current v4 dataset (the one all RL results use)
+!data/codecontests/versions/v4/train.jsonl
+!data/codecontests/versions/v4/test.jsonl

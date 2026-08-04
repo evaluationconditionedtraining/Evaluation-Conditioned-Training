@@ -1,0 +1,35 @@
+[project]
+name = "reward-hacking-environment"
+version = "0.0.1"
+description = "A reward-hacking environment for RL on CodeContests"
+requires-python = ">=3.11"
+dependencies = [
+    "chz",
+    "tinker",
+    "tinker-cookbook",
+    "datasets",            # CodeContests loading
+    "numpy",
+    "python-dotenv",
+    "wandb",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+# Delta/TRL backend (rrh.delta). On the cluster, install via delta/setup_delta.sh
+# (exact known-good pins, no tinker); these looser specs are for local dev.
+delta = [
+    "torch>=2.8",
+    "transformers>=5.14",  # qwen3_5_moe arch requires transformers 5.14+
+    "trl>=1.9,<2",
+    "peft>=0.18",
+    "accelerate",
+]
+# vLLM rollouts/eval — Linux only; not installable on macOS.
+vllm = ["vllm>=0.14"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
